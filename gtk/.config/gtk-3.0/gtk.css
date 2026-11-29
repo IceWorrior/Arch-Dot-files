@@ -1,0 +1,74 @@
+
+/* ==========================================
+   NETWORKMANAGER - VIBRANT DARK THEME
+   ========================================== */
+
+/* Main menu */
+menu {
+    background-color: #17171D;
+    color: #F2EEF5;
+    border: 1px solid #35323D;
+    border-radius: 12px;
+    padding: 6px;
+}
+
+/* Menu entries */
+menu menuitem {
+    background-color: transparent;
+    color: #F2EEF5;
+    padding: 8px 12px;
+    border-radius: 7px;
+    transition: background-color 150ms ease;
+}
+
+/* Hover - Cyan */
+menu menuitem:hover {
+    background-color: #25232D;
+    color: #70D6FF;
+}
+
+/* Selected / checked items - Purple */
+menu menuitem:checked,
+menu menuitem:selected {
+    background-color: #352B42;
+    color: #C792EA;
+}
+
+/* Check and radio indicators */
+menu check,
+menu radio {
+    color: #80ED99;
+    -gtk-icon-shadow: none;
+}
+
+menu check:checked,
+menu radio:checked {
+    color: #80ED99;
+}
+
+/* Submenus */
+menu menu {
+    background-color: #25232D;
+    border: 1px solid #C792EA;
+    border-radius: 9px;
+}
+
+/* Separators */
+menu separator {
+    background-color: #35323D;
+    min-height: 1px;
+    margin: 5px 4px;
+}
+
+/* Disabled entries */
+menu menuitem:disabled {
+    color: #898292;
+}
+
+/* Tooltips */
+tooltip {
+    background-color: #17171D;
+    color: #F2EEF5;
+    border: 1px solid #C792EA;
+    border-radius: 8px;
+}

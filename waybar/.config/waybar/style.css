@@ -1,0 +1,242 @@
+
+@import "colors.css";
+
+/* =========================================
+   GLOBAL
+========================================= */
+
+* {
+    border: none;
+    border-radius: 0;
+    min-height: 0;
+    box-shadow: none;
+    text-shadow: none;
+}
+
+window#waybar {
+    background: transparent;
+    color: @fg;
+    border: none;
+}
+
+/* =========================================
+   COMMON MODULE PILL
+========================================= */
+
+#workspaces,
+#window,
+#clock,
+#custom-memory,
+#custom-temperature,
+#network,
+#group-volume,
+#battery,
+#power-profiles-daemon,
+#custom-notification,
+#tray {
+    background: @surface;
+    border: 0;
+    border-radius: 999px;
+    padding: 0px 12px;
+    margin: 5px 4px;
+    color: @fg;
+}
+
+/* =========================================
+   LEFT - WORKSPACES
+========================================= */
+
+#workspaces {
+    padding: 2px 6px;
+}
+
+#workspaces button {
+    background: transparent;
+    color: @muted;
+    border: none;
+    border-radius: 999px;
+    padding: 0px 9px;
+    margin: 3px 2px;
+    transition: all 150ms ease;
+}
+
+#workspaces button:hover {
+    background: @hover;
+    color: @fg;
+}
+
+#workspaces button.active {
+    background: @elevated;
+    color: @blue;
+}
+
+#workspaces button.urgent {
+    color: @red;
+}
+
+#workspaces button.empty {
+    color: @subtle;
+}
+
+/* Window title */
+
+#window {
+    color: @fg;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+
+/* =========================================
+   CENTER - CLOCK
+========================================= */
+
+#clock {
+    color: @yellow;
+    font-weight: bold;
+    padding: 0px 18px;
+}
+
+/* =========================================
+   RIGHT - SYSTEM INFORMATION
+========================================= */
+
+/* Memory */
+
+#custom-memory {
+    color: @purple;
+}
+
+/* Temperature */
+
+#custom-temperature {
+    color: @orange;
+}
+
+/* Network */
+
+#network {
+    color: @cyan;
+}
+
+#network.disconnected {
+    color: @red;
+}
+
+/* =========================================
+   VOLUME GROUP
+========================================= */
+
+#pulseaudio-slider {
+    background: transparent;
+    border-radius: 0;
+    padding: 0;
+    margin: 0 8px;
+    min-width: 100px;
+}
+
+#pulseaudio-slider slider {
+    min-width: 12px;
+    min-height: 12px;
+    background: @green;
+    border-radius: 50%;
+}
+
+#pulseaudio-slider trough {
+    min-width: 100px;
+    min-height: 5px;
+    background: @elevated;
+    border-radius: 999px;
+}
+
+#pulseaudio-slider highlight {
+    min-height: 5px;
+    background: @green;
+    border-radius: 999px;
+}
+
+/* =========================================
+   BATTERY
+========================================= */
+
+#battery {
+    color: @green;
+}
+
+#battery.charging {
+    color: @cyan;
+}
+
+#battery.warning {
+    color: @yellow;
+}
+
+#battery.critical:not(.charging) {
+    color: @red;
+}
+
+/* =========================================
+   POWER PROFILES
+========================================= */
+
+#power-profiles-daemon {
+    color: @blue;
+}
+
+/* =========================================
+   SYSTEM TRAY
+========================================= */
+
+#tray {
+    padding: 0px 12px;
+}
+
+#tray > .passive {
+    -gtk-icon-effect: dim;
+}
+
+#tray > .needs-attention {
+    -gtk-icon-effect: highlight;
+}
+
+/* =========================================
+   HOVER EFFECTS
+========================================= */
+
+#workspaces:hover,
+#window:hover,
+#clock:hover,
+#custom-memory:hover,
+#custom-temperature:hover,
+#network:hover,
+#group-volume:hover,
+#battery:hover,
+#power-profiles-daemon:hover,
+#tray:hover {
+    background: @hover;
+}
+
+/* =========================================
+   TOOLTIP
+========================================= */
+
+tooltip {
+    background: @surface;
+    border: 1px solid @hover;
+    border-radius: 10px;
+}
+
+tooltip label {
+    color: @fg;
+    padding: 5px;
+}
+
+#custom-notification {
+    color: @blue;
+    font-family: "JetBrainsMono Nerd Font";
+    font-size: 14px;
+}
+
+#custom-notification:hover {
+    background: @hover;
+}
+

@@ -1,0 +1,18 @@
+/* One Dark Chalk - Color Palette */
+
+@define-color bg       #282C34;
+@define-color surface  #21252B;
+@define-color elevated #2C313A;
+@define-color hover    #3E4451;
+
+@define-color fg       #ABB2BF;
+@define-color muted    #7D8799;
+@define-color subtle   #5C6370;
+
+@define-color red      #E06C75;
+@define-color orange   #D19A66;
+@define-color yellow   #E5C07B;
+@define-color green    #98C379;
+@define-color cyan     #56B6C2;
+@define-color blue     #61AFEF;
+@define-color purple   #C678DD;

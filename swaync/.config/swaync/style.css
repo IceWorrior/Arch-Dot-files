@@ -1,0 +1,197 @@
+
+/* ==========================================
+   One Dark Chalk — SwayNC 0.12.6
+   ========================================== */
+
+/* Palette */
+@define-color bg       #282C34;
+@define-color surface  #21252B;
+@define-color elevated #2C313A;
+@define-color hover    #3E4451;
+
+@define-color fg       #ABB2BF;
+@define-color muted    #7D8799;
+@define-color subtle   #5C6370;
+
+@define-color red      #E06C75;
+@define-color orange   #D19A66;
+@define-color yellow   #E5C07B;
+@define-color green    #98C379;
+@define-color cyan     #56B6C2;
+@define-color blue     #61AFEF;
+@define-color purple   #C678DD;
+
+/* Global */
+* {
+    font-family: "JetBrainsMono Nerd Font";
+    font-size: 11px;
+    color: @fg;
+}
+
+/* ==========================================
+   Window backgrounds
+   ========================================== */
+
+/* Floating notification layer */
+/* Window backgrounds */
+
+window {
+    background: transparent;
+    background-color: transparent;
+}
+
+.notificationwindow,
+.floating-notifications,
+.blankwindow,
+ {
+    background: @bg;
+    background-color: @bg;
+}
+/* ==========================================
+   Control center
+   ========================================== */
+
+.control-center {
+    background: @bg;
+    background-color: @bg;
+    border: 2px solid @blue;
+    border-radius: 18px;
+    padding: 12px;
+}
+
+/* ==========================================
+   Notification cards
+   ========================================== */
+
+.notification-row {
+    background: transparent;
+    outline: none;
+    margin: 5px 0;
+}
+
+.notification {
+    background: @surface;
+    background-color: @surface;
+    border: 1px solid @elevated;
+    border-radius: 14px;
+    padding: 10px;
+}
+
+.notification-content {
+    background: transparent;
+    padding: 4px;
+}
+
+.summary {
+    color: @blue;
+    font-weight: bold;
+}
+
+.body {
+    color: @fg;
+}
+
+.time {
+    color: @muted;
+}
+
+/* Notification actions */
+.notification-action {
+    background: @elevated;
+    color: @fg;
+    border: none;
+    border-radius: 999px;
+    padding: 6px 12px;
+}
+
+.notification-action:hover {
+    background: @hover;
+    color: @blue;
+}
+
+/* ==========================================
+   Control center widgets
+   ========================================== */
+
+.widget-title,
+.widget-dnd,
+.widget-mpris,
+.widget-volume,
+.widget-backlight {
+    background: @surface;
+    border-radius: 14px;
+    padding: 10px;
+    margin: 5px 0;
+}
+
+/* Title */
+.widget-title {
+    color: @blue;
+    font-weight: bold;
+}
+
+.widget-title > button {
+    background: @elevated;
+    color: @fg;
+    border: none;
+    border-radius: 999px;
+    padding: 5px 12px;
+}
+
+.widget-title > button:hover {
+    background: @hover;
+}
+
+/* Do Not Disturb */
+.widget-dnd {
+    color: @purple;
+}
+
+.widget-dnd > switch {
+    background: @elevated;
+    border-radius: 999px;
+}
+
+.widget-dnd > switch:checked {
+    background: @purple;
+}
+
+/* ==========================================
+   Sliders
+   ========================================== */
+
+scale trough {
+    background: @elevated;
+    border-radius: 999px;
+    min-height: 5px;
+}
+
+scale highlight {
+    background: @blue;
+    border-radius: 999px;
+}
+
+scale slider {
+    background: @fg;
+    border-radius: 50%;
+    min-width: 12px;
+    min-height: 12px;
+}
+
+/* ==========================================
+   Scrollbar
+   ========================================== */
+
+scrollbar {
+    background: transparent;
+}
+
+scrollbar slider {
+    background: @subtle;
+    border-radius: 999px;
+}
+
+/* Empty state */
+.widget-title label {
+    color: @fg;
+}

@@ -1,0 +1,12 @@
+# Personal GTK data
+gtk/.config/gtk-3.0/bookmarks
+
+# Spicetify third-party Marketplace app
+spicetify/.config/spicetify/CustomApps/marketplace/
+spicetify/.config/spicetify/CustomApps/marketplace-dist.zip
+
+# Temporary and backup files
+*.bak
+*.old
+*.tmp
+*~

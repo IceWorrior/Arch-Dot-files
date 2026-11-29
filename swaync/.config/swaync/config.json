@@ -1,0 +1,20 @@
+{
+"positionX": "right",
+"positionY": "top",
+
+"layer-shell": true,
+"layer-shell-cover-screen": true,
+
+"fit-to-screen": false,
+
+"control-center-width": 420,
+"control-center-height": 650,
+
+"control-center-positionX": "right",
+"control-center-positionY": "top",
+
+"control-center-margin-top": 10,
+"control-center-margin-right": 10,
+"control-center-margin-bottom": 10,
+"control-center-margin-left": 10
+}
